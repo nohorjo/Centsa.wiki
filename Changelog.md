@@ -9,7 +9,8 @@
 - Made comment datalist case insensitive.
 - Added strict budget calculation mode.
 - Disabled IP and port configuration.
-- Accounts page now displays a sum of account balances
+- Accounts page now displays a sum of account balances.
+- Added transaction filter feature.
 
 ## v1.1
 - Fixed inserting of fractional amounts/costs.
