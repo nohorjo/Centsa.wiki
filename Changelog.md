@@ -1,4 +1,7 @@
 ## vX.X
+- Improved budget calculation to ignore not started expenses.
+- Improved budget calculation to not suggest more than literal amount available.
+- Prevented expense start date being before end date.
 
 ## v1.2
 - Reworked 'all' budget calculation to not exclude automatics.
