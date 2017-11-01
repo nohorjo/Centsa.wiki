@@ -1,4 +1,18 @@
-## vX.X
+## Next
+- Fixed bug when updater directory doesn't exist.
+
+## 1.4
+- Added instance count for expenses.
+- Removed ended from expense and removed ability to edit expenses.
+- Added instance count for expenses and ETA to next transaction.
+- Improved budget calculation.
+
+
+## v1.3
+- Improved budget calculation to ignore not started expenses.
+- Improved budget calculation to not suggest more than literal amount available.
+- Prevented expense start date being before end date.
+- Added auto-update feature.
 
 ## v1.2
 - Reworked 'all' budget calculation to not exclude automatics.
