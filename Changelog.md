@@ -7,7 +7,6 @@
 - Added instance count for expenses and ETA to next transaction.
 - Improved budget calculation.
 
-
 ## v1.3
 - Improved budget calculation to ignore not started expenses.
 - Improved budget calculation to not suggest more than literal amount available.
