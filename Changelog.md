@@ -4,6 +4,7 @@
 - Fixed updater self deletion.
 - Fixed enter key to submit transfer.
 - Fixed import progress percentage bar.
+- Fixed reloading total expenses after deletions.
 
 ## 1.4
 - Added instance count for expenses.
