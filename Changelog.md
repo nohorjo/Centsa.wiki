@@ -2,6 +2,7 @@
 - Fixed bug when updater directory doesn't exist.
 - Fixed amount filter higlighting.
 - Fixed updater self deletion.
+- Fixed enter key to submit transfer.
 
 ## 1.4
 - Added instance count for expenses.
