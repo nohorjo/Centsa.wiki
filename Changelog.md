@@ -3,6 +3,7 @@
 - Fixed amount filter higlighting.
 - Fixed updater self deletion.
 - Fixed enter key to submit transfer.
+- Fixed import progress percentage bar.
 
 ## 1.4
 - Added instance count for expenses.
