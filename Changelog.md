@@ -6,6 +6,7 @@
 - Fixed import progress percentage bar.
 - Fixed reloading total expenses after deletions.
 - Added account correction feature.
+- Changed to bind to localhost only.
 
 ## 1.4
 - Added instance count for expenses.
