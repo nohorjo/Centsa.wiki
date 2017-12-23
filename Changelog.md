@@ -1,4 +1,6 @@
 ## Next
+
+## 1.5
 - Fixed bug when updater directory doesn't exist.
 - Fixed amount filter higlighting.
 - Fixed updater self deletion.
