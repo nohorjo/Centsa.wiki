@@ -1,4 +1,5 @@
 ## Next
+- #33 Added filtered transaction sums.
 
 ## 1.5
 - Fixed bug when updater directory doesn't exist.
