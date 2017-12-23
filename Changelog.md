@@ -5,6 +5,7 @@
 - Fixed enter key to submit transfer.
 - Fixed import progress percentage bar.
 - Fixed reloading total expenses after deletions.
+- Added account correction feature.
 
 ## 1.4
 - Added instance count for expenses.
