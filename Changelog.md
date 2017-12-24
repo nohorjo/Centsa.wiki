@@ -1,6 +1,7 @@
 ## Next
 - #33 Added filtered transaction sums.
 - #73 Added auto apply update.
+- #46 Added transaction highlighting based on value.
 
 ## 1.5
 - Fixed bug when updater directory doesn't exist.
