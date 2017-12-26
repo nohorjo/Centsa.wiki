@@ -3,6 +3,7 @@
 - #73 Added auto apply update.
 - #46 Added transaction highlighting based on value.
 - #32 Added transaction page size control.
+- #78 Added regex feature for transaction filter.
 
 ## 1.5
 - Fixed bug when updater directory doesn't exist.
