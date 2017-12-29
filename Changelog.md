@@ -5,6 +5,7 @@
 - #32 Added transaction page size control.
 - #78 Added regex feature for transaction filter.
 - Added zooming to summary chart.
+- Changed PNGs to SVGs for smoother graphics.
 
 ## 1.5
 - Fixed bug when updater directory doesn't exist.
