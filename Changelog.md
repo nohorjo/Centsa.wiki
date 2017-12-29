@@ -7,7 +7,7 @@
 - Added zooming to summary chart.
 - Changed PNGs to SVGs for smoother graphics.
 
-## 1.5
+## v1.5
 - Fixed bug when updater directory doesn't exist.
 - Fixed amount filter higlighting.
 - Fixed updater self deletion.
@@ -17,7 +17,7 @@
 - Added account correction feature.
 - Changed to bind to localhost only.
 
-## 1.4
+## v1.4
 - Added instance count for expenses.
 - Removed ended from expense and removed ability to edit expenses.
 - Added instance count for expenses and ETA to next transaction.
