@@ -1,10 +1,12 @@
 ## Next
+## 1.6
 - #33 Added filtered transaction sums.
 - #73 Added auto apply update.
 - #46 Added transaction highlighting based on value.
 - #32 Added transaction page size control.
 - #78 Added regex feature for transaction filter.
 - Added zooming to summary chart.
+- #70 Added automatic transactions.
 
 ## 1.5
 - Fixed bug when updater directory doesn't exist.
