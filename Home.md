@@ -1,4 +1,4 @@
-![Centsa](https://raw.githubusercontent.com/nohorjo/Centsa/master/application/layout/default/logo.svg?sanitize=true)
+![Centsa](https://raw.githubusercontent.com/nohorjo/Centsa/master/static/logo.svg?sanitize=true)
 
 # About
 
