@@ -1,7 +1,8 @@
-## Next
+## Current
+- #21 Added export functionality.
 
 ## v2.0
-- Ported to node as a web application
+- Ported to node as a web application.
 
 ## v1.6
 - #33 Added filtered transaction sums.
