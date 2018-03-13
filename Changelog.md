@@ -1,4 +1,5 @@
 ## Next
+- #93 Added client-side error dialog
 
 ## v2.0
 - Ported to node as a web application
