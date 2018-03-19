@@ -1,6 +1,7 @@
 ## Current
 - #21 Added export functionality.
-- #93 Added client-side error dialog
+- #93 Added client-side error dialog.
+- #92 Added default account selection.
 
 ## v2.0
 - Ported to node as a web application.
