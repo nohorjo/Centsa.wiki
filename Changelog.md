@@ -1,7 +1,10 @@
 ## Current
+
+## v2.1
 - #21 Added export functionality.
 - #93 Added client-side error dialog.
 - #92 Added default account selection.
+- #44 Added import rule insertion and editing.
 
 ## v2.0
 - Ported to node as a web application.
