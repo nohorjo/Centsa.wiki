@@ -1,4 +1,5 @@
-## Current
+## Next
+- #11 Added ability to rename accounts.
 
 ## v2.1
 - #21 Added export functionality.
