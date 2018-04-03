@@ -1,4 +1,6 @@
 ## Next
+
+## v2.2
 - #11 Added ability to rename accounts.
 
 ## v2.1
