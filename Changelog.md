@@ -1,5 +1,8 @@
 ## Next
 
+## v2.3
+- #107 Added _sign in with Google_ option.
+
 ## v2.2
 - #11 Added ability to rename accounts.
 
