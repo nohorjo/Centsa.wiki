@@ -1,4 +1,5 @@
 ## Next
+- #112 Filter transactions by clicking on the graph on the summary page.
 
 ## v2.3
 - #107 Added _sign in with Google_ option.
