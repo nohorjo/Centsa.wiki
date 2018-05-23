@@ -1,5 +1,8 @@
 ## Next
+
+#2.4
 - #112 Filter transactions by clicking on the graph on the summary page.
+- #115 New ability to give access to, and control other users' accounts.
 
 ## v2.3
 - #107 Added _sign in with Google_ option.
