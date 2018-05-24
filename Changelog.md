@@ -1,6 +1,6 @@
 ## Next
 
-#2.4
+## v2.4
 - #112 Filter transactions by clicking on the graph on the summary page.
 - #115 New ability to give access to, and control other users' accounts.
 
