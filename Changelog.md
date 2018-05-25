@@ -1,4 +1,5 @@
 ## Next
+- #113 Improved transaction colouring.
 
 ## v2.4
 - #112 Filter transactions by clicking on the graph on the summary page.
