@@ -1,5 +1,6 @@
 ## Next
 - #113 Improved transaction colouring.
+- #117 Bug fixes.
 
 ## v2.4
 - #112 Filter transactions by clicking on the graph on the summary page.
