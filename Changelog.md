@@ -1,6 +1,7 @@
 ## Next
 - #113 Improved transaction colouring.
 - #114 Auto select type and comment from expense.
+- #79 Added tabbed transactions.
 - #117 Bug fixes.
 
 ## v2.4
