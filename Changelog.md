@@ -1,4 +1,5 @@
 ## Next
+- #120 Highlight every Monday, or next day, in transactions.
 
 ## v2.5
 - #113 Improved transaction colouring.
