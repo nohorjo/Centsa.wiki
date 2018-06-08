@@ -1,7 +1,10 @@
 ## Next
+
+## v2.6
 - #120 Highlight every Monday, or next day, in transactions.
 - #119 Redirection on unauthorised.
 - #121 Added a trend-line in the summary chart.
+- #118 UI improvements.
 
 ## v2.5
 - #113 Improved transaction colouring.
