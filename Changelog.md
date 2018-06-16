@@ -1,5 +1,9 @@
 ## Next
+
+## v2.7
 - #101 Added animations.
+- #122 #123 #124 Bug fixes.
+- Using DB session storage for persistence across reboots.
 
 ## v2.6
 - #120 Highlight every Monday, or next day, in transactions.
