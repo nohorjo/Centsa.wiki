@@ -1,5 +1,8 @@
 ## Next
 
+## v2.8
+- Using file-cached session storage to alleviate database.
+
 ## v2.7
 - #101 Added animations.
 - #122 #123 #124 Bug fixes.
