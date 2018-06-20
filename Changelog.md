@@ -1,4 +1,5 @@
 ## Next
+- Moved Facebook and Google app IDs to environment variables.
 
 ## v2.8
 - Using file-cached session storage to alleviate database.
