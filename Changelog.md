@@ -1,6 +1,7 @@
 ## Next
-- Moved Facebook and Google app IDs to environment variables.
 - #35 Added logging.
+- Moved Facebook and Google app IDs to environment variables.
+- Sort types pie.
 
 ## v2.8
 - Using file-cached session storage to alleviate database.
