@@ -1,4 +1,6 @@
 ## Next
+
+## v2.9
 - #35 Added logging.
 - Moved Facebook and Google app IDs to environment variables.
 - Sort types pie.
