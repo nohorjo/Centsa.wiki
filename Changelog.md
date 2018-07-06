@@ -1,4 +1,5 @@
 ## Next
+- UI improvements.
 
 ## v2.9
 - #35 Added logging.
