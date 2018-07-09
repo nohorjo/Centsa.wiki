@@ -1,5 +1,6 @@
 ## Next
 - UI improvements.
+- #126 New budget calculations.
 
 ## v2.9
 - #35 Added logging.
