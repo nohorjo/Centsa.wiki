@@ -1,6 +1,9 @@
 ## Next
+
+## v2.10
 - UI improvements.
 - #126 New budget calculations.
+- #36 Added savings goals feature.
 
 ## v2.9
 - #35 Added logging.
