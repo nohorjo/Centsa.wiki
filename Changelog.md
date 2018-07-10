@@ -1,4 +1,5 @@
 ## Next
+- #108 Multiple comments in filter.
 
 ## v2.10
 - #126 New budget calculations.
