@@ -1,5 +1,6 @@
 ## Next
 - #108 Multiple comments in filter.
+- #130 Performance upgrade through caching data in session.
 
 ## v2.10
 - #126 New budget calculations.
