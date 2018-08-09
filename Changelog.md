@@ -1,9 +1,10 @@
 ## Next
+- #134 Bug fixes.
 
 ## v2.11
 - #108 Multiple comments in filter.
 - #130 Performance upgrade through caching data in session.
-- #134 Fixed expense type day.
+- #132 Fixed expense type day.
 
 ## v2.10
 - #126 New budget calculations.
