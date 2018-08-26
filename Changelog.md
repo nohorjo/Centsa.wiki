@@ -1,6 +1,6 @@
 ## Next
 - #139 Added budget limiter to maintain positive cashflow.
-- #133 #134 Bug fixes.
+- #133 #134 #136 Bug fixes.
 
 ## v2.11
 - #108 Multiple comments in filter.
