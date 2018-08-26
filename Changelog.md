@@ -1,4 +1,5 @@
 ## Next
+- #139 Added budget limiter to maintain positive cashflow.
 - #133 #134 Bug fixes.
 
 ## v2.11
