@@ -2,6 +2,7 @@
 
 ## v2.12
 - #139 Added budget limiter to maintain positive cashflow.
+- #144 Switched session store to be mainly file based with DB backup.
 - #133 #134 #136 #140 Bug fixes.
 
 ## v2.11
