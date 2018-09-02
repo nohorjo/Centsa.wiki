@@ -1,5 +1,6 @@
 ## Next
 - #144 Switched session store to be mainly file based with DB backup.
+- #138 Updated budget calculations with goals and removed goals past its time.
 
 ## v2.12
 - #139 Added budget limiter to maintain positive cashflow.
