@@ -1,4 +1,5 @@
 ## Next
+- #149 Created admin page.
 
 ## v2.13
 - #144 Switched session store to be mainly file based with DB backup.
