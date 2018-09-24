@@ -1,5 +1,6 @@
 ## Next
 - #149 Created admin page.
+- Moved Google client ID to server side.
 
 ## v2.13
 - #144 Switched session store to be mainly file based with DB backup.
