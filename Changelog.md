@@ -1,6 +1,7 @@
 ## Next
 - #149 Created admin page.
 - Moved Google client ID to server side.
+- Added five-week period options to positive cashflow period and moving average.
 
 ## v2.13
 - #144 Switched session store to be mainly file based with DB backup.
