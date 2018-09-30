@@ -1,5 +1,6 @@
 ## Next
 - #149 Created admin page.
+- #142 New user account page with notifications and user deletion.
 - Moved Google client ID to server side.
 - Added five-week period options to positive cashflow period and moving average.
 
