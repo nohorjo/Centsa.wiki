@@ -1,4 +1,6 @@
 ## Next
+
+## v2.14
 - #149 Created admin page.
 - #142 New user account page with notifications and user deletion.
 - #151 Manual log in.
