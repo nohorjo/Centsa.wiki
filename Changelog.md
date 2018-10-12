@@ -1,4 +1,7 @@
 ## Next
+- #141 Icons and smaller sidebar.
+- #150 Better warnings when deleting entities.
+- UI improvements.
 
 ## v2.14
 - #149 Created admin page.
