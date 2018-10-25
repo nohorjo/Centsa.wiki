@@ -1,6 +1,10 @@
 ## Next
+
+## v2.15
 - #141 Icons and smaller sidebar.
 - #150 Better warnings when deleting entities.
+- #148 Import scripts error handling.
+- Updated AngularJS
 - UI improvements.
 - Bug fixes.
 
