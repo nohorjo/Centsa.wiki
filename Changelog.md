@@ -1,4 +1,5 @@
 ## Next
+- Bug fixes.
 
 ## v2.15
 - #141 Icons and smaller sidebar.
