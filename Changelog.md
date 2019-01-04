@@ -1,4 +1,5 @@
 ## Next
+- #157 Auto zoom chart to cover only the last year.
 - Bug fixes.
 
 ## v2.15
