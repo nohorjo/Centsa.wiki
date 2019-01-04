@@ -78,7 +78,7 @@
 
 ## v2.0
 - Ported to node as a web application.
-
+___
 ## v1.6
 - #33 Added filtered transaction sums.
 - #73 Added auto apply update.
