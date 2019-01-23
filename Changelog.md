@@ -1,5 +1,8 @@
 ## Next
+
+## v2.16
 - #157 Auto zoom chart to cover only the last year.
+- #153 Savings account feature.
 - Bug fixes.
 
 ## v2.15
