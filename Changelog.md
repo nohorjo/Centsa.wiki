@@ -1,5 +1,6 @@
-## Next
-
+## v3.0
+- #125 Mobile PWA
+___
 ## v2.16
 - #157 Auto zoom chart to cover only the last year.
 - #153 Savings account feature.
