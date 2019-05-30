@@ -1,3 +1,6 @@
+## v3.1
+- Security fixes
+
 ## v3.0
 - #125 Mobile PWA
 ___
