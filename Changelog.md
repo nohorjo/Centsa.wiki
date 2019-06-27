@@ -1,8 +1,11 @@
+## Next
+- #162 UI fixes.
+
 ## v3.1
-- Security fixes
+- Security fixes.
 
 ## v3.0
-- #125 Mobile PWA
+- #125 Mobile PWA.
 ___
 ## v2.16
 - #157 Auto zoom chart to cover only the last year.
