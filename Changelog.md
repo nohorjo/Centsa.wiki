@@ -1,5 +1,8 @@
 ## Next
+
+## v3.2
 - #162 UI fixes.
+- New (strict) time budget mode
 
 ## v3.1
 - Security fixes.
